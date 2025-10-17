@@ -1,0 +1,1 @@
+Listens to events added on google calender and sends a notification on slack with a classification of the type of event it is based NLP analysis of the description entyered in google classroom. Categories of events include: "Focus", "Work", "Recovery", "Physical Activity"
